@@ -22,7 +22,7 @@
   </div>
   <div class="mb-3">
     <label class="form-label">Enter task date</label>
-    <button type="button" class="btn-solid theme-primary justify-content-start btn btn-primary" id="datepicker1" aria-labelledby="datepicker1Label datepicker1Value" data-bs-locale="en-US" data-bs-date-format='{"month":"2-digit","day":"2-digit","year":"numeric"}' data-bs-toggle="datepicker">
+    <button type="button" id"dtime" class="btn-solid theme-primary justify-content-start btn btn-primary" id="datepicker1" aria-labelledby="datepicker1Label datepicker1Value" data-bs-locale="en-US" data-bs-date-format='{"month":"2-digit","day":"2-digit","year":"numeric"}' data-bs-toggle="datepicker">
   <span class="visually-hidden" id="datepicker1Label">Appointment date</span>
   <svg class="bi" width="16" height="16" aria-hidden="true"><use href="#calendar-week" /></svg>
   <span id="datepicker1Value" data-bs-datepicker-display>Choose a date…</span>
@@ -37,8 +37,9 @@
 <br>
 <div class="card" style="width: 18rem;">
   <div class="card-body">
-    <h5 id="name+food">Food</h5>
-    <p id="food+price">Price</p>
+    <h5 id="name+food">Task</h5>
+    <h6 id="date+task">Date</h6>
+    <p id="food+price">Category</p>
   </div>
 </div>
     <script src="script.js"></script>
